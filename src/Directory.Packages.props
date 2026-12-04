@@ -6,7 +6,7 @@
   <ItemGroup>
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="30.0.1" />
     <PackageVersion Include="TUnit" Version="1.90.2" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.191" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.192" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="SixLabors.ImageSharp" Version="4.1.4" />
     <PackageVersion Include="Verify" Version="33.8.0" />
